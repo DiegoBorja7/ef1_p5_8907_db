@@ -151,6 +151,7 @@ resource "aws_instance" "mi-instancia-examen-db" {
     systemctl enable httpd
     systemctl start httpd
 
+
     if [ -f /var/www/html/index.html ]; then
       echo "OK" > /var/www/html/health.html
     fi

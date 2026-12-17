@@ -1,1 +1,10 @@
-.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe
+.terraform/
+
+# Local Terraform state and plans
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
